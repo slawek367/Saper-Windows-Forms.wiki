@@ -1,0 +1,1 @@
+[PDF project description download (in Polish)](https://drive.google.com/open?id=0By1fMOLq2xrXQk5KSFAzSmZJV2c)
